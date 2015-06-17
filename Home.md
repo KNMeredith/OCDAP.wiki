@@ -18,6 +18,9 @@ The code is comprised of HTML5, Javascript, and PHP.
 ## How do I join in on the project?
 
 There are still many improvements that need to be made to this project, which will be listed on another page of this wiki. If you would like to contribute to this project, please feel free to contact any of the people listed below:
+
 Katherine Nelson - kknelson15@gmail.com
+
 Barrett Koster - kosterb@meredith.edu
+
 Jason Andrus - andrusja@meredith.edu
